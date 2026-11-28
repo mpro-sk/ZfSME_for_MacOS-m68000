@@ -1,6 +1,7 @@
 ZfSME_for_MacOS-m68000
 
-Add Czech and Slovak language support for Plain TeX in OzTeX (Classic Mac OS).
+Add Czech and Slovak language support (csplain) for Plain TeX in OzTeX 
+(Classic Mac OS).
 
 OzTeX: https://macintoshgarden.org/apps/oztex-2
 

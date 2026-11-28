@@ -11,9 +11,9 @@ OPmac: https://petr.olsak.net/opmac.html
 ZfSME: https://www.overleaf.com/read/qmybtpksbhps
 
 V tomto repozitári sa nachádza podpora pre používanie formátu csplain 
-v distribúcii TeX pre procesory Motorola 680x0 a Macintosh System 7 -- 
-OzTeX 2.1, ako aj podpora pre použitie makrobalíkov OPmac a ZfSME pre 
-formát csplain.
+v distribúcii TeX pre Macintosh System 7 s procesormi Motorola 680x0 
+-- OzTeX 2.1, ako aj podpora pre použitie makrobalíkov OPmac a ZfSME
+pre formát csplain.
 
 Všetky súbory v adresári ZfSME, aj na mnohých ďaľších miestach, majú 
 formátovanie konca riadkov, tak ako sa používalo v klasickom MacOS. Tam kde

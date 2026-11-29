@@ -24,7 +24,5 @@ Trilogie.tex aj v prípade maximálneho rozsahu zbierky (všetky tri novely)
 nedošlo k vyčerpaniu pamäte. To slovo reálne je v úvozovkách z dvoch dôvodov:
 
 1. Pokiaľ beží OzTeX, nie je možné spustiť ani pamäťovo nenáročný textový
-   editor a platí to aj naopak. Taže ak potrebujeme editovať zdrojový .tex
-   súbor, je potrebné
-
+   editor pre editáciu zdrojového .tex súboru, a platí to aj naopak. 
 

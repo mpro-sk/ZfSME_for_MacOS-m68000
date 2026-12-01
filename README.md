@@ -52,7 +52,7 @@ Trilogie.ref.
 Testované v emulátore Basilisk II, s ROM Quadra 630 
 https://en.wikipedia.org/wiki/Macintosh_Quadra_630,
 36 MB RAM, System 7.5.3, (v rovnakej konfigurácii, akú som mal možnosť používať 
-s označením ako LC 630 niekedy v 2. polovici 90. rokov). 
+(vo verzii označenej ako LC 630) niekedy v 2. polovici 90. rokov). 
 Možné je používať väčšinu funkcií, ktoré umožňuje výstup do dvi,
 ale niektoré funkcie nefungujú (kapitálky, zavesené interpunkčné znamienka).
 Z tohto dôvodu boli upravené niektoré makrá v ZfSME.tex, aby sa aj pri ich

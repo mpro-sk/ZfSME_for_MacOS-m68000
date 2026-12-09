@@ -76,7 +76,7 @@ OzTeX obsadí celú voľnú časť RAM. Reálne použitie je preto obmedzené, h
 ak je nastavená aj v emulátore pôvodná rýchlosť, ktorá by bola pri použití 
 8 MHz procesora Motorola 68000 v Macintosh Plus. Treba však mať na pamäti,
 že v čase uvedenia tohto počítača na trh (január 1986) ani pre TeX nebola
-k dispozícia verzia 3, ktorá by umožnila použitie formátu csplain.  Z dôvodu
-absencie potrebných systémových fontov a obmedzené použitie QuicDraw pri 
-množstve voľnej RAM, je v tomto prípade použitie obmedzené na bitmapové (.pk)
-cs-fonty.
+k dispozícia verzia 3, ktorá by umožnila použitie formátu csplain.  Po
+doplnení potrebných systémových fontov a uvoľnení RAM, aby bolo možné
+použiť QuckDraw, aj v tomto prípade nie je použitie obmedzené len na 
+bitmapové (.pk) cs-fonty.

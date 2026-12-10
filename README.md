@@ -78,5 +78,5 @@ ak je nastavená aj v emulátore pôvodná rýchlosť, ktorá by bola pri použi
 že v čase uvedenia tohto počítača na trh (január 1986) ani pre TeX nebola
 k dispozícia verzia 3, ktorá by umožnila použitie formátu csplain.  Po
 doplnení potrebných systémových fontov a uvoľnení RAM, aby bolo možné
-použiť QuckDraw, aj v tomto prípade nie je použitie obmedzené len na 
-bitmapové (.pk) cs-fonty.
+použiť QuckDraw, aj v tomto prípade je možné použiť iné ako bitmapové (.pk)
+cs-fonty.

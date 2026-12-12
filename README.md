@@ -58,12 +58,12 @@ ale niektoré funkcie nefungujú (kapitálky, zavesené interpunkčné znamienka
 Z tohto dôvodu boli upravené niektoré makrá v ZfSME.tex, aby sa aj pri ich
 výbere v nastavení neukončil beh TeX-u chybou.
 Generovanie niektorých znakov pomocou OzMF (METAFONT) pri použitom rozlíšení
-vykazuje pre cs-fonty chyby. Viditeľné je to pri čísliciach 3, 6 a 9, ako aj
-pri písmene veľké B. Zobrazenie bitmapových fontov aj tak nevyzerá veľmi
-dobre. Odporúčam preto používať systémové fonty, ktoré používajú v prehliadači
-DVI pre ich zobrazenie QuickDraw, takže zobrazenie je lepšie (hlavne ak sa
-používa iná, ako 100% veľkosť zobrazenia). Pred ich použitím je potrebné, aby
-sa aktivovali cez menu OzTeX-u > Config > Add System PS Fonts.
+300 dpi vykazuje pre cs-fonty chyby. Viditeľné je to pri čísliciach 3, 6 a 9,
+ako aj pri písmene veľké B. Zobrazenie bitmapových fontov aj tak nevyzerá 
+veľmi dobre. Odporúčam preto používať systémové fonty, ktoré používajú
+v  prehliadači DVI pre ich zobrazenie QuickDraw, takže zobrazenie je lepšie 
+(hlavne ak sa používa iná, ako 100% veľkosť zobrazenia). Pred ich použitím je 
+potrebné, aby sa aktivovali cez menu OzTeX-u > Config > Add System PS Fonts.
 
 Uvedená verzia OzTeX-u dokonca funguje aj v emulátore Mini vMac, ktorý emuluje 
 Apple Macintosh Plus 

@@ -25,8 +25,8 @@ nedošlo k vyčerpaniu pamäte. Slovo "reálne" je v úvodzovkách z dvoch dôvo
 
 1. Pokiaľ beží OzTeX, nie je možné spustiť ani pamäťovo nenáročný textový
    editor pre editáciu zdrojového .tex súboru, a platí to aj naopak. Malou
-   útechou je fakt, že BBEdit aj DVI prehliadač OzTeX-u sa po opätovnom
-   spustení vrátia na miesto pred ich ukončením.
+   útechou je fakt, že textový edior BBEdit aj DVI prehliadač OzTeX-u sa po
+   opätovnom spustení vrátia na miesto pred ich ukončením.
 
 2. Rýchlosť procesora Motorola 61000 použitá Macintosh Plus bola nízka, keďže
    taktovacia frekvencia bola len 8 MHz. Napríklad generovanie 19 strán 

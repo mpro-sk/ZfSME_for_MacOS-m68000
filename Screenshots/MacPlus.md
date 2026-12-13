@@ -29,18 +29,35 @@ nedošlo k vyčerpaniu pamäte. Slovo "reálne" je v úvodzovkách z dvoch dôvo
    opätovnom spustení vrátia na miesto pred ich ukončením.
 
 2. Rýchlosť procesora Motorola 61000 použitá Macintosh Plus bola nízka, keďže
-   taktovacia frekvencia bola len 8 MHz. Napríklad generovanie 19 strán 
-   najmenšieho formátu 78 x 78 mm, určeného pre obrazovku mobilu s takýmto
+   taktovacia frekvencia bola len 8 MHz. Napríklad generovanie 11 strán 
+   formátu 96 x 128 mm, určeného pre obrazovku e-ink čítačky s takýmto
    displejom, ktorého obsahom bola okrem úvodnej strany, predslovu a edičnej
    poznámky len kapitola pre kontrolu diakritiky, trval preklad do DVI súboru
-   281 sekúnd pri nastavenej pôvodnej rýchlosti na emulátore Mini vMac
-   (MacPlus-Trilogie-TestDia-Run.png). Preklad celej zbierky s 901 stranami
-   tohto formátu trvalo 440 sekúnd pri nastavenej 16 násobnej rýchlosti 
+   265 sekúnd pri nastavenej pôvodnej rýchlosti na emulátore Mini vMac
+   (MacPlus-Trilogie-TestDia-Run.png). Preklad celej zbierky s 537 stranami
+   tohto formátu trvalo 389 sekúnd pri nastavenej 16 násobnej rýchlosti 
    emulátora (MacPlus-vMacSpeed.png, MacPlus-Trilogie-Run.png), takže na 
-   reálnom počítači by trval preklad skoro 2 hodiny. Pre správne zobrazenie
-   generovaných častí z .ref súboru sú pritom potrebné aspoň dva preklady.
-   Uvedený DVI súbor slúži len pre zobrazenie, ale pre reálne použitie (pri
-   použití formátov pre tlač) zostáva ešte prevod do .ps súboru, v tomto 
-   prípade pomocou OzDVIPS.
+   reálnom počítači by trval preklad pribižne 1 a 3/4 hodiny. Ak sa použili
+   systémové fonty (čo sa robí pomocou virtuálnych fontov) je potrebné počítať
+   aj s úpravou DVI súboru, čo môže trvať niekoľko minút naviac. Pre správne
+   zobrazenie generovaných častí z .ref súboru sú pritom potrebné aspoň dva
+   preklady. Uvedený DVI súbor slúži len pre zobrazenie, ale pre reálne 
+   použitie (pri použití formátov pre tlač) zostáva ešte prevod do .ps 
+   súboru, v tomto prípade pomocou OzDVIPS. Toto je časovo rovnako nátočné,
+   ako preklad do DVI súboru.
+   
+<!--
+Počítač Macintosh Plus mal už rozhranie SCSI, takže bolo možné pripájať
+množstvo rôznych zariadení a zároveň poskytovalo, na tú dobu, veľkú rýchlosť,
+takže nebol problém pripojiť externý disk alebo skener. Toto, v kombinácii s
+možnosťou mať až 4 MB RAM, umožnilo používanie novej generácie aplikácií.
+Dá sa povedať že práve tento počítač stál pri zrode DTP, keďže cenovo už bol
+dostupný aj pre menšie firmy, alebo jednotlivcov. Skúšal som preto porovnať
+aj rýchlosť zobrazovania strany v QuarkXPress 3.3, ktorý na tomto počítači 
+funguje tiež, s prehliadačom DVI v OzTeX. Je zaujímavé, že v tom Quark-u je
+zobrazovanie rýchlejšie, aj keď sa používajú rovnaké systémové fonty, ktoré
+sú vykreslovené pomocou QuickDraw.
+-->
+
 
 

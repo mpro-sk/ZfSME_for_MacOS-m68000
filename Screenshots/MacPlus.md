@@ -24,13 +24,15 @@ Trilogie.tex, aj v prípade maximálneho rozsahu zbierky (všetky tri novely),
 nedošlo k vyčerpaniu pamäte. Slovo "reálne" je v úvodzovkách z dvoch dôvodov:
 
 1. Pokiaľ beží OzTeX, nie je možné spustiť ani pamäťovo nenáročný textový
-   editor pre editáciu zdrojového .tex súboru, a platí to aj naopak. Malou
-   útechou je fakt, že textový edior BBEdit aj DVI prehliadač OzTeX-u sa po
-   opätovnom spustení vrátia na miesto pred ich ukončením.
+   editor pre editáciu zdrojového .tex súboru, a platí to aj naopak. V tomto
+   prípade nepomôže ani použitie System 6.0.8 so spustením MultiFinder-u, 
+   ktorý už umožňoval multitasking aplikácií. Malou útechou je fakt, že 
+   textový edior BBEdit aj DVI prehliadač OzTeX-u sa po opätovnom spustení
+   vrátia na miesto pred ich ukončením.
 
 2. Rýchlosť procesora Motorola 61000 použitá Macintosh Plus bola nízka, keďže
    taktovacia frekvencia bola len 8 MHz. Napríklad generovanie 11 strán 
-   formátu 96 x 128 mm, určeného pre obrazovku e-ink čítačky s takýmto
+   formátu 96 x 128 mm, určeného pre čítačku kníh Amazon Kindle s takýmto
    displejom, ktorého obsahom bola okrem úvodnej strany, predslovu a edičnej
    poznámky len kapitola pre kontrolu diakritiky, trval preklad do DVI súboru
    265 sekúnd pri nastavenej pôvodnej rýchlosti na emulátore Mini vMac
@@ -48,7 +50,8 @@ nedošlo k vyčerpaniu pamäte. Slovo "reálne" je v úvodzovkách z dvoch dôvo
    
 <!--
 Počítač Macintosh Plus mal už rozhranie SCSI, takže bolo možné pripájať
-množstvo rôznych zariadení a zároveň poskytovalo, na tú dobu, veľkú rýchlosť,
+množstvo rôznych zariadení a zároveň poskytovalo, na tú dobu (predstavenie
+tohto modelu bolo v roku 1986 a ukončenie výroby v roku 1990), veľkú rýchlosť,
 takže nebol problém pripojiť externý disk alebo skener. Toto, v kombinácii s
 možnosťou mať až 4 MB RAM, umožnilo používanie novej generácie aplikácií.
 Dá sa povedať že práve tento počítač stál pri zrode DTP, keďže cenovo už bol

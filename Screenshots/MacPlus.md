@@ -45,9 +45,35 @@ nedošlo k vyčerpaniu pamäte. Slovo "reálne" je v úvodzovkách z dvoch dôvo
    zobrazenie generovaných častí z .ref súboru sú pritom potrebné aspoň dva
    preklady. Uvedený DVI súbor slúži len pre zobrazenie, ale pre reálne 
    použitie (pri použití formátov pre tlač) zostáva ešte prevod do .ps 
-   súboru, v tomto prípade pomocou OzDVIPS. Toto je časovo rovnako nátočné,
+   súboru, v tomto prípade pomocou OzDVIPS. Toto je časovo rovnako náročné,
    ako preklad do DVI súboru.
    
+V súbore Mac630-MacPlus-Trilogie-Tiraz.png je ukážka obrazoviek z emulátorov
+Macintosh Quadra/Performa 630 ako aj Macintosh Plus. Výstup je rovnaký, len
+použité rozlíšenie obrazoviek je iné. Keďže sa v tomto prípade použil systémový
+font rodiny New Century, je výstup dobre čitateľný aj pri nižšom rozlíšení.
+Pre porovnanie je tu aj obrazovka Macintosh Plus pri použití CS varianty fontu
+Computer Modern, ktorý je pri rovnakej veľkosti zväčšenia oveľa horšie 
+čitateľný (MacPlus-Trilogie-Tiraz.pk.png), aj keď na CRT monitore tohto 
+počítača by to vyzeralo lepšie. Obdobne je to pri zobrazení generovaného obsahu
+pri teste diakritiky MacPlus-Trilogie-TestDia.png a 
+MacPlus-Trilogie-TestDia.pk.png. V súboroch MacPlus-Trilogie-Doslov_1.png a
+MacPlus-Trilogie-Doslov_2.png je zobrazenie rôznych veľkostí písma na jednej
+strane, kedy je pri zobrazení pomocou systémových fontov ukázaná dobrá 
+čitateľnosť aj pri menších veľkostiach, ktoré sú použité v poznámke pod čiarou.
+
+V súbore MacPlus-Trilogie-csr10.300pk-3_6_9.png je ukážka čísel 3, 6 a 9, ktoré
+majú deformované ťahy pri použití písma csr10 pre rozlíšenie 300 dpi. Zväčšenie
+je nastavené na 100 %, takže deformácie sú dobre viditeľné. Toto písmo bolo
+generované aplikáciou OzMF, čo je integrovaná verzia METAFONT-u ktorú obsahuje
+distribúcia OzTeX. Z pamäťových dôvodov nedôjde ku generovaniu bitmapových pk
+súborov na Macintosh Plus automaticky pri otvorení DVI súboru. Pokiaľ chcete
+tieto deformácie odstrániť, bolo by potrebné inak nastaviť niektoré parametre
+pre METAFONT, ktoré sa používajú generovanie .pk súborov v nástroji MakeTeXPK,
+alebo je možné použiť .pk súbory z inej (dobovej) distribúcie CSTeX-u,
+napríklad z emTeX, ktorá sa používala v 90. rokoch pre DOS alebo OS/2.
+  
+
 <!--
 Počítač Macintosh Plus mal už rozhranie SCSI, takže bolo možné pripájať
 množstvo rôznych zariadení a zároveň poskytovalo, na tú dobu (predstavenie

@@ -1,1 +1,7 @@
-Tieto fonty je potrebne mat v System Folder:Fonts. Pokial tam chybaju, je mozne ich doplnit do tohto adresara (len tie, ktore chybaju).
+Tieto fonty je potrebné mať v System Folder:Fonts. Pokiaľ tam chýbajú, je 
+možné ich doplniť do tohto adresára (len tie, ktoré chýbajú).
+
+Font Monaco CE je určený pre použitie v textovom editore BBEdit. Pokiaľ sa
+použije, všetky zdrojové .tex súbory budú zobrazené správne. Ostatné fonty
+sú určené pre použitie v OzTeX a môžu byť použité pre správne zobrazenie 
+vygenerovaných DVI súborov.

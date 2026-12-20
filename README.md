@@ -26,7 +26,14 @@ nakopírovať do adresárovej štruktúry OzTeX. Jedná sa o nové súbory v tej
 adresárovej štruktúre. Jedinou výnimkou je prepísanie súboru 
 OzTeX 2.1:Configs:Default, ktorý umožňuje používať doplnené menu, ako aj
 nastavenie parametrov, aby bolo možné robiť úpravy a vytvoriť podľa nich
-vlastný formát csplain.fmt
+vlastný formát csplain.fmt. Pokiaľ chcete používať aj aplikáciu OzDVIPS, ktorá
+sa používa na vytvorenie postscriptového súboru z formátu DVI, je možné
+prepísať aj súbory v adresári OzTeX 2.1:DVIPS:Inputs: -- súbor config.ps
+slúži na nastavenie veľkostí papiera, kde je okrem predvoleného formátu A4
+možné prepínačom -t A5 alebo -t B5  nastaviť veľkosti papiera na tlačové
+formáty, ktoré sa používajú v makrách ZfSME; v súbore psfonts.map sú doplnené
+postscriptové základné fonty (Bookman, New Centuty Schoolbook, Palatino, Times 
+New Roman a neproporcionálne písmo Courier).
 
 V adresári SystemFolder-Fonts sa nachádzajú systémové fonty Bookman, New Century
 Schoolbook, Palatino a Times, ktoré je možné použiť v csplain. Pre emuláciu
